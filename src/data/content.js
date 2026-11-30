@@ -77,9 +77,7 @@ export const experience = [
     role: 'Junior iOS Engineer Intern',
     company: 'Apple Developer Academy',
     logo: appleAcademyLogo,
-    points: [
-      `Shipped working products across macOS, IoT, and AR through iterative research, prototyping, and testing. Independently built TypeTAP, a macOS Swift focus training app, owned the embedded real-time sensor pipeline for ChainGo (IoT mango shipment monitoring with BIKI Indonesia feeding macOS/iOS apps), and built Wush, an AR experience using RealityKit, Vision, and AVFoundation.`,
-    ],
+    points: `Shipped working products across macOS, IoT, and AR through iterative research, prototyping, and testing. Independently built TypeTAP, a macOS Swift focus training app, owned the embedded real-time sensor pipeline for ChainGo (IoT mango shipment monitoring with BIKI Indonesia feeding macOS/iOS apps), and built Wush, an AR experience using RealityKit, Vision, and AVFoundation.`,
     stack: ['Swift', 'SwiftUI', 'ESP32', 'MQTT', 'RealityKit'],
   },
   {
@@ -87,9 +85,7 @@ export const experience = [
     role: 'Fullstack Developer Intern',
     company: 'Color Of Indonesia',
     logo: coiLogo,
-    points: [
-      'Translated stakeholder requirements into technical specs and built two fullstack Laravel and MySQL web applications, including a CMS with CRUD admin dashboards. Coordinated with a peer developer, integrated internal forms via webhooks to automate data flow, and deployed and maintained production applications on cPanel for server stability and uptime.',
-    ],
+    points: 'Translated stakeholder requirements into technical specs and built two fullstack Laravel and MySQL web applications, including a CMS with CRUD admin dashboards. Coordinated with a peer developer, integrated internal forms via webhooks to automate data flow, and deployed and maintained production applications on cPanel for server stability and uptime.',
     stack: ['Laravel', 'PHP', 'MySQL', 'cPanel'],
   },
   {
@@ -97,9 +93,7 @@ export const experience = [
     role: 'Cloud Computing Graduate',
     company: 'Bangkit Academy',
     logo: bangkitLogo,
-    points: [
-      'Built and deployed Express.js RESTful APIs integrated with a Flask ML model for real-time financial anomaly detection and NLP spending reports in the EzMoney app. Containerized services with Docker on Google Cloud Run for scalability and high availability, and implemented API authentication/authorization and production monitoring.`',
-    ],
+    points: 'Built and deployed Express.js RESTful APIs integrated with a Flask ML model for real-time financial anomaly detection and NLP spending reports in the EzMoney app. Containerized services with Docker on Google Cloud Run for scalability and high availability, and implemented API authentication/authorization and production monitoring.',
     stack: ['Google Cloud', 'Node.js'],
   },
 ]
