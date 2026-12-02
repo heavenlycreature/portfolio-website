@@ -102,7 +102,7 @@ export const projects = [
   {
     slug: 'relic',
     title: 'Rèlic – Collaborative Friendship Scrapbook',
-    summary: 'A friendship app that turns photos from hangouts into a shared scrapbook. #148 in Photo & Video on the App Store.',
+    summary: 'A friendship app built around a limited shared photo roll, so every shot is intentional and every hangout becomes a memory you can hold on to.',
     period: 'Sep 2026 – Nov 2026',
     type: 'iOS & iPad App',
     live: true,
@@ -119,10 +119,10 @@ export const projects = [
       { role: 'Mentors', members: ['Haryanto Salim', 'Luqman Adi Prasatya Hamaki', 'William Chrisandy'] },
     ],
     details: [
-      'Rèlic is a friendship app that makes sharing photos together better through collaborative scrapbooking. It is live on the App Store and reached #148 in the Photo & Video category.',
-      'Our team came from different fields and universities but shared one value: connection. That led us to a relationship most of us take for granted: friendship. Our research started from one question: why do friendships drift apart without any conflict? After interviewing dozens of people, we found a common thread: friendship often has nothing tangible to hold on to.',
-      'So many photos from hangouts just sit in someone’s gallery and never get seen again. With Rèlic, they become a shared scrapbook, a tangible piece of your friendship and a small ritual that keeps bringing friends back to each other. It took many iterations to reach problem-solution fit.',
-      'To make sure it worked for friend groups, we ran two rounds of usability testing at events we hosted ourselves, Trivia Night at Bersuaka and Pitch a Friend at BarBaboon, where people tried Rèlic together in a real hangout setting. We also showcased Rèlic at Talent Spark 2026 by Apple Developer Academy @ BINUS.',
+      'Rèlic is a friendship app built to elevate the time friends spend together. Instead of adding another endless photo feed, it gives a friend group one shared roll and turns the moments they capture into something tangible they can keep.',
+      'It started from a question: why do friendships drift apart without any conflict? Through dozens of interviews, we found that friendship rarely has anything tangible to anchor it. Hangout photos pile up in one person’s gallery and are rarely seen again, and the moment fades along with them.',
+      'So we made Rèlic limited on purpose. Like a disposable film camera, each roll has a set number of shots, which makes every photo intentional, and nobody can peek until the roll ends. Then the group opens every photo together and turns the roll into a shared scrapbook: a keepsake of their friendship and a small ritual that keeps bringing them back to each other.',
+      'We validated the experience with friend groups in real hangouts, running two rounds of usability testing at events we hosted, Trivia Night at Bersuaka and Pitch a Friend at BarBaboon. Rèlic was showcased at Talent Spark 2026 by Apple Developer Academy @ BINUS, and after launch it reached #148 in Photo & Video on the App Store.',
     ],
   },
   {
