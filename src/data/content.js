@@ -77,7 +77,7 @@ export const experience = [
     role: 'Junior iOS Engineer Intern',
     company: 'Apple Developer Academy',
     logo: appleAcademyLogo,
-    points: `Shipped working products across macOS, IoT, and AR through iterative research, prototyping, and testing. Independently built TypeTAP, a macOS Swift focus training app, owned the embedded real-time sensor pipeline for ChainGo (IoT mango shipment monitoring with BIKI Indonesia feeding macOS/iOS apps), and built Wush, an AR experience using RealityKit, Vision, and AVFoundation.`,
+    points: `Shipped working products across macOS, IoT, and AR through iterative research, prototyping, and testing. Independently built TypeTAP, a macOS Swift focus training app, owned the embedded real-time sensor pipeline for ChainGo (IoT mango shipment monitoring with BIKI Indonesia feeding macOS/iOS apps), built Wush, an AR experience using RealityKit, Vision, and AVFoundation, and co-developed Rèlic, a collaborative scrapbooking app for friends, from user research and usability testing to its App Store launch.`,
     stack: ['Swift', 'SwiftUI', 'ESP32', 'MQTT', 'RealityKit'],
   },
   {
@@ -99,6 +99,30 @@ export const experience = [
 ]
 
 export const projects = [
+  {
+    slug: 'relic',
+    title: 'Rèlic – Collaborative Friendship Scrapbook',
+    summary: 'A friendship app that turns photos from hangouts into a shared scrapbook. #148 in Photo & Video on the App Store.',
+    period: 'Sep 2026 – Nov 2026',
+    type: 'iOS & iPad App',
+    live: true,
+    url: 'https://apps.apple.com/id/app/r%C3%A8lic/id6835803670',
+    linkLabel: 'View on App Store',
+    image: '/projects/relic.jpg',
+    gallery: '/projects/relic-gallery.jpg',
+    stack: ['Swift', 'SwiftUI'],
+    role: 'Developer & Researcher',
+    team: [
+      { role: 'Team', members: ['Syaharani Alicia Azzahra', 'Nabiel Ahmad', 'Fikri Yudhistira Ajiwijaya'] },
+      { role: 'Mentors', members: ['Haryanto Salim', 'Luqman Adi Prasatya Hamaki', 'William Chrisandy'] },
+    ],
+    details: [
+      'Rèlic is a friendship app that makes sharing photos together better through collaborative scrapbooking. It is live on the App Store and reached #148 in the Photo & Video category.',
+      'Our team came from different fields and universities but shared one value: connection. That led us to a relationship most of us take for granted: friendship. Our research started from one question: why do friendships drift apart without any conflict? After interviewing dozens of people, we found a common thread: friendship often has nothing tangible to hold on to.',
+      'So many photos from hangouts just sit in someone’s gallery and never get seen again. With Rèlic, they become a shared scrapbook, a tangible piece of your friendship and a small ritual that keeps bringing friends back to each other. It took many iterations to reach problem-solution fit.',
+      'To make sure it worked for friend groups, we ran two rounds of usability testing at events we hosted ourselves, Trivia Night at Bersuaka and Pitch a Friend at BarBaboon, where people tried Rèlic together in a real hangout setting. We also showcased Rèlic at Talent Spark 2026 by Apple Developer Academy @ BINUS.',
+    ],
+  },
   {
     slug: 'chaingo',
     title: 'ChainGo – IoT Cold-Chain Monitoring',
