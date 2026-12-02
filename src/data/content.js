@@ -109,7 +109,7 @@ export const projects = [
     url: 'https://apps.apple.com/id/app/r%C3%A8lic/id6835803670',
     linkLabel: 'View on App Store',
     image: '/projects/relic.jpg',
-    gallery: '/projects/relic-gallery.jpg',
+    gallery: ['/projects/relic-gallery.jpg', '/projects/relic-chart.jpg'],
     stack: ['Swift', 'SwiftUI'],
     role: 'iOS Engineer',
     team: [

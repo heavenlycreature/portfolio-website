@@ -36,11 +36,16 @@ export default function ProjectDetail() {
       </div>
       <h1 className="mt-2 text-2xl font-bold tracking-tight text-zinc-900 sm:text-3xl dark:text-white">{project.title}</h1>
       <p className="mt-2 text-sm">{project.summary}</p>
-      <img
-        src={project.gallery}
-        alt={project.title}
-        className="mt-8 w-full rounded-xl border border-zinc-200 dark:border-zinc-800"
-      />
+      <div className="mt-8 space-y-4">
+        {[project.gallery].flat().map((src) => (
+          <img
+            key={src}
+            src={src}
+            alt={project.title}
+            className="w-full rounded-xl border border-zinc-200 dark:border-zinc-800"
+          />
+        ))}
+      </div>
       <div className="mt-8 space-y-4 text-sm leading-relaxed">
         {project.details.map((d) => (
           <p key={d}>{d}</p>
