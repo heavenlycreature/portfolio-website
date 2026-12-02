@@ -111,9 +111,11 @@ export const projects = [
     image: '/projects/relic.jpg',
     gallery: '/projects/relic-gallery.jpg',
     stack: ['Swift', 'SwiftUI'],
-    role: 'Developer & Researcher',
+    role: 'iOS Engineer',
     team: [
-      { role: 'Team', members: ['Syaharani Alicia Azzahra', 'Nabiel Ahmad', 'Fikri Yudhistira Ajiwijaya'] },
+      { role: 'iOS Engineer', members: ['Brian Chang', 'Fikri Yudhistira Ajiwijaya'] },
+      { role: 'UI/UX Designer', members: ['Nabiel Ahmad'] },
+      { role: 'Project Manager & Illustrator', members: ['Syaharani Alicia Azzahra'] },
       { role: 'Mentors', members: ['Haryanto Salim', 'Luqman Adi Prasatya Hamaki', 'William Chrisandy'] },
     ],
     details: [
